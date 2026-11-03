@@ -89,4 +89,4 @@ Requer Python 3. O `.DSK` resultante pode ser montado direto em webMSX/openMSX.
 
 - **Alcatraz — A Fuga Impossível** (1986): Wilson Fazzio Martins, do livro *Jogos de Habilidade* (ed. Aleph).
 - Código-fonte original preservado e documentado pelo curso [MarMSX](https://marmsx.msxall.com/cursos/jogos/alcatraz/).
-- **Ports HTML/JavaScript e MSX BASIC, e a sequência Alcatraz 2**: Rodrigo G. M. Garcia.
+- **Ports HTML/JavaScript e MSX BASIC, e a sequência Alcatraz 2**: Rodrigo G. M. Garcia ([rgmgbr](https://github.com/rgmgbr)).
